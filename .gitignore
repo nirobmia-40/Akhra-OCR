@@ -1,0 +1,29 @@
+# Environment and secrets
+.miniconda/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Python backend
+backend/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Flutter and Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Android generated and local files
+.gradle/
+local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/

@@ -77,3 +77,4 @@ flutter build apk --release
   make equations structurally correct. Always review critical formulas.
 - PDF “edit” currently means editing the note and exporting again; arbitrary
   PDF annotation is out of scope for this version.
+
